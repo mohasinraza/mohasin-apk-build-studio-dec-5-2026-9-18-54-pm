@@ -1,0 +1,6 @@
+{
+  "name": "Mohasin APK Build Studio",
+  "description": "Android project manager, GitHub Actions cloud build engine, AI-powered build error repair platform, and Appetize live preview studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
